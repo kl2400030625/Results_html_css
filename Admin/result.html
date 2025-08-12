@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Result Management</title>
+    <link rel="stylesheet" href="results.css">
+</head>
+<body>
+
+    <h1>Result Management</h1>
+    <div class="admin-card">
+        <h2>Insert Result</h2>
+        <form>
+            <label>Course*: <input type="text"></label><br><br>
+            <label>Student*: <input type="text"></label><br><br>
+            <label>Internal (0–30): <input type="number" max="30"></label><br><br>
+            <label>External (0–70): <input type="number" max="70"></label><br><br>
+            <label>Total: <input type="number" readonly></label><br><br>
+            <label>Grade: <input type="text"></label><br><br>
+            <button type="submit">Save</button>
+        </form>
+    </div>
+
+    <div class="admin-card">
+        <h2>Result List</h2>
+        <table border="1" cellpadding="10">
+            <tr>
+                <th>ResultID</th>
+                <th>Student</th>
+                <th>Course</th>
+                <th>Internal</th>
+                <th>External</th>
+                <th>Total</th>
+                <th>Grade</th>
+                <th>AY</th>
+                <th>Semester</th>
+                <th>Actions</th>
+            </tr>
+            <tr>
+                <td>1</td><td>Sai Kumar</td><td>CSE101</td><td>25</td><td>65</td><td>90</td><td>A+</td><td>2024-25</td><td>1</td><td>Edit | Delete</td>
+            </tr>
+        </table>
+    </div>
+
+</body>
+</html>

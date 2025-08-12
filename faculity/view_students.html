@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course-wise Students</title>
+    <link rel="stylesheet" href="view_students.css">
+</head>
+<body>
+    <h1>Course-wise Student List</h1>
+
+    <div class="faculty-card">
+        <form class="filters">
+            <select>
+                <option>Course</option>
+                <option>CSE101</option>
+                <option>MTH102</option>
+            </select>
+            <select>
+                <option>Section</option>
+                <option>A</option>
+                <option>B</option>
+            </select>
+            <select>
+                <option>AY</option>
+                <option>2024-25</option>
+            </select>
+            <select>
+                <option>Semester</option>
+                <option>1</option>
+                <option>2</option>
+            </select>
+            <button type="submit">Filter</button>
+        </form>
+
+        <table border="1" cellpadding="10">
+            <thead>
+                <tr>
+                    <th>StudentID</th>
+                    <th>Name</th>
+                    <th>Roll No</th>
+                    <th>Email</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>ST001</td>
+                    <td>Ravi Kumar</td>
+                    <td>22CS101</td>
+                    <td>ravi@university.edu</td>
+                    <td>Active</td>
+                </tr>
+                <tr>
+                    <td>ST002</td>
+                    <td>Anjali Sharma</td>
+                    <td>22CS102</td>
+                    <td>anjali@university.edu</td>
+                    <td>Active</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>
